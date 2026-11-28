@@ -52,7 +52,15 @@ public class BioskopWithScanner30 {
             } else if (menu == 2) {
                 System.out.println("\n--- Daftar Penonton ---");
                 for (int i = 0; i < penonton.length; i++) {
-                    System.out.println("Baris ke-" + (i + 1) + ": " + String.join(", ", penonton[i]));
+                    System.out.print("Baris ke-" + (i + 1) + ": ");
+                    for (int j = 0; j < penonton[i].length; j++) {
+                        String isiKursi = (penonton[i][j] == null) ? "***" : penonton[i][j];
+                        System.out.print(isiKursi);
+                        if (j < penonton[i].length - 1) {
+                            System.out.print(", ");
+                        }
+                    }
+                    System.out.println();
                 }
             } else if (menu == 3) {
                 System.out.println("Program selesai.");
