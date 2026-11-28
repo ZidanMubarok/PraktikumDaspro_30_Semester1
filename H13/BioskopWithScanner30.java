@@ -5,26 +5,49 @@ import java.util.Scanner;
 public class BioskopWithScanner30 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        int baris, kolom;
+        int baris, kolom, menu;
         String nama, pilihan;
         String[][] penonton = new String[4][2];
 
         while (true) {
-            System.out.print("Masukkan nama: ");
-            nama = sc.nextLine();
-            System.out.print("Masukkan baris: ");
-            baris = sc.nextInt();
-            System.out.print("Masukkan kolom: ");
-            kolom = sc.nextInt();
+            System.out.println();
+            System.out.println(" MENU BIOSKOP ");
+            System.out.println("1. Input data penonton");
+            System.out.println("2. Tampilkan daftar penonton");
+            System.out.println("3. Exit");
+            System.out.print("Pilih menu (1-3): ");
+            menu = sc.nextInt();
             sc.nextLine();
 
-            penonton[baris - 1][kolom - 1] = nama;
-            System.out.print("Input penonton lainnya? (y/n): ");
-            pilihan = sc.nextLine();
-            if (pilihan.equalsIgnoreCase("n")) {
+            if (menu == 1) {
+                while (true) {
+                    System.out.print("Masukkan nama: ");
+                    nama = sc.nextLine();
+                    System.out.print("Masukkan baris: ");
+                    baris = sc.nextInt();
+                    System.out.print("Masukkan kolom: ");
+                    kolom = sc.nextInt();
+                    sc.nextLine();
+
+                    penonton[baris - 1][kolom - 1] = nama;
+
+                    System.out.print("Input penonton lainnya? (y/n): ");
+                    pilihan = sc.nextLine();
+                    if (pilihan.equalsIgnoreCase("n")) {
+                        break;
+                    }
+                }
+            } else if (menu == 2) {
+                System.out.println("\n--- Daftar Penonton ---");
+                for (int i = 0; i < penonton.length; i++) {
+                    System.out.println("Baris ke-" + (i + 1) + ": " + String.join(", ", penonton[i]));
+                }
+            } else if (menu == 3) {
+                System.out.println("Program selesai.");
                 break;
+            } else {
+                System.out.println("Menu tidak valid!");
             }
         }
-
     }
 }
