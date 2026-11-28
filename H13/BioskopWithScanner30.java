@@ -2,7 +2,7 @@ package H13;
 
 import java.util.Scanner;
 
-public class BioskopWithScanner {
+public class BioskopWithScanner30 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int baris, kolom;
@@ -25,5 +25,6 @@ public class BioskopWithScanner {
                 break;
             }
         }
+
     }
 }
