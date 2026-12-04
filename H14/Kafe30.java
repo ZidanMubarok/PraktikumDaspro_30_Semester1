@@ -19,6 +19,8 @@ public class Kafe30 {
 
     public static void main(String[] args) {
         Menu();
+        Menu();
+        Menu();
         System.out.println();
         System.out.println("Jumlah menu yang ada di kafe : " + jumlahMenu());
     }
