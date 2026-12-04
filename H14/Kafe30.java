@@ -6,13 +6,11 @@ public class Kafe30 {
         return 6;
     }
 
-    public static void main(String[] args) {
-        Menu();
-        System.out.println();
-        System.out.println("Jumlah menu yang ada di kafe : " + jumlahMenu());
-    }
-
-    public static void Menu() {
+    public static void Menu(String namaPelanngan, boolean isMember) {
+        System.out.println("Selamat datang. " + namaPelanngan + " !");
+        if (isMember) {
+            System.out.println("Anda adlah member. Dapatkan diskon 10% setipa pembelian!");
+        }
         System.out.println("==== MENU RESTO KAFE ====");
         System.out.println("1. Kopi Hitam - Rp.15.000");
         System.out.println("2. Capucino - Rp.20.000");
@@ -23,4 +21,11 @@ public class Kafe30 {
         System.out.println("==========================");
         System.out.println("Silakan pilih menu yang anda inginkan.");
     }
+
+    public static void main(String[] args) {
+        Menu("Budi", false);
+        System.out.println();
+        System.out.println("Jumlah menu yang ada di kafe : " + jumlahMenu());
+    }
+
 }
