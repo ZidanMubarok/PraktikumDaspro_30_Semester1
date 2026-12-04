@@ -1,6 +1,17 @@
 package H14;
 
 public class Kafe30 {
+
+    static int jumlahMenu() {
+        return 6;
+    }
+
+    public static void main(String[] args) {
+        Menu();
+        System.out.println();
+        System.out.println("Jumlah menu yang ada di kafe : " + jumlahMenu());
+    }
+
     public static void Menu() {
         System.out.println("==== MENU RESTO KAFE ====");
         System.out.println("1. Kopi Hitam - Rp.15.000");
@@ -11,17 +22,5 @@ public class Kafe30 {
         System.out.println("6. Mie Goreng - Rp.18.000");
         System.out.println("==========================");
         System.out.println("Silakan pilih menu yang anda inginkan.");
-    }
-
-    static int jumlahMenu() {
-        return 6;
-    }
-
-    public static void main(String[] args) {
-        Menu();
-        Menu();
-        Menu();
-        System.out.println();
-        System.out.println("Jumlah menu yang ada di kafe : " + jumlahMenu());
     }
 }
