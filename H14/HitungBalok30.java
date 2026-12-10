@@ -13,23 +13,31 @@ public class HitungBalok30 {
         return volume;
     }
 
+    static int hitungLuasPermukaanBalok(int p, int l, int t) {
+        int luasPermukaan = 2 * (hitungLuas(p, l) + hitungLuas(p, t) + hitungLuas(l, t));
+        return luasPermukaan;
+    }
+
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
-        int p, l, t, L, vol;
 
-        System.out.println("Masukkan panjang");
-        p = input.nextInt();
+        for (int i = 1; i <= 3; i++) {
+            System.out.println("=== Balok ke-" + i + " ===");
+            System.out.print("Masukkan panjang: ");
+            int p = input.nextInt();
+            System.out.print("Masukkan lebar: ");
+            int l = input.nextInt();
+            System.out.print("Masukkan tinggi: ");
+            int t = input.nextInt();
 
-        System.out.println("Masukkan lebar");
-        l = input.nextInt();
+            int L = hitungLuas(p, l);
+            int vol = hitungVolume(t, p, l);
+            int lp = hitungLuasPermukaanBalok(p, l, t);
 
-        System.out.println("Masukkan tinggi");
-        t = input.nextInt();
-
-        L = hitungLuas(p, l);
-        System.out.println("Luas Persegi Panjang adalah " + L);
-        vol = hitungVolume(t, p, l);
-        System.out.println("Volume Balok adalah " + vol);
+            System.out.println("Luas Persegi Panjang adalah " + L);
+            System.out.println("Volume Balok ke-" + i + " adalah " + vol);
+            System.out.println("Luas Permukaan Balok ke-" + i + " adalah " + lp + "\n");
+        }
 
         input.close();
     }
