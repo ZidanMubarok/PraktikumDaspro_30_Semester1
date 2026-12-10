@@ -27,10 +27,10 @@ public class Kafe30 {
         System.out.println("Silakan pilih menu yang Anda inginkan.");
     }
 
-    public static int hitungTotalHarga30(int pilihanMenu, int banyakItem) {
+    public static int hitungTotalHarga30(int noMenu, int banyakItem) {
         int[] hargaItems = { 15000, 20000, 22000, 12000, 10000, 18000 };
 
-        int hargaTotal = hargaItems[pilihanMenu - 1] * banyakItem;
+        int hargaTotal = hargaItems[noMenu - 1] * banyakItem;
         return hargaTotal;
     }
 
@@ -48,14 +48,30 @@ public class Kafe30 {
         int jam = sc.nextInt();
         Menu(nama, isMember, jam);
 
-        System.out.print("Masukkan no menu yang ingin dipesan : ");
-        int noMenu = sc.nextInt();
-        System.out.print("Masukkan jumlah item yang ingin dipesan : ");
-        int jmlItem = sc.nextInt();
+        int totalKeseluruhan = 0;
+        String lanjutPesan = "y";
 
-        int totalBayar = hitungTotalHarga30(noMenu, jmlItem);
+        while (lanjutPesan.equalsIgnoreCase("y")) {
+            System.out.print("\nMasukkan nomor menu yang ingin Anda pesan: ");
+            int noMenu = sc.nextInt();
 
-        System.out.println("Total harga untuk pesanan anda : Rp." + totalBayar);
+            // Validasi nomor menu harus 1 sampai 6
+            if (noMenu < 1 || noMenu > 6) {
+                System.out.println("Menu tidak tersedia.No menu (1-6) !");
+                continue;
+            }
+
+            System.out.print("Masukkan jumlah item yang ingin dipesan : ");
+            int jmlItem = sc.nextInt();
+
+            int totalPerMenu = hitungTotalHarga30(noMenu, jmlItem);
+
+            totalKeseluruhan+=totalPerMenu;
+            System.out.print("Apakah ingin memesan menu lain? (y/n): ");
+            lanjutPesan = sc.next();
+        }
+
+        System.out.println("Total harga untuk pesanan anda : Rp." + totalKeseluruhan);
 
         sc.close();
     }
