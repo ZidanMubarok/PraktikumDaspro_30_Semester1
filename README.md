@@ -26,9 +26,12 @@ Repository ini berisi kumpulan tugas **Jobsheet Praktikum Dasar Pemrograman (Das
 |  7  | Jobsheet 7 - Latihan Studi Kasus              | ✅ Selesai |
 |  8  | UTS -                                         | ✅ Selesai |
 |  9  | Jobsheet 9 - Perulangan                       | ✅ Selesai |
-|  10  | Jobsheet 10 - Perulangan Bercabang                       | ✅ Selesai |
-|  11  | Kuis                        | ✅ Selesai |
-|  12  | Jobsheet 12 - Array 1 Dimensi                       | ✅ Selesai |
+| 10  | Jobsheet 10 - Perulangan Bercabang            | ✅ Selesai |
+| 11  | Kuis                                          | ✅ Selesai |
+| 12  | Jobsheet 12 - Array 1 Dimensi                 | ✅ Selesai |
+| 12  | Jobsheet 13 - Array 2 Dimensi                 | ✅ Selesai |
+| 12  | Jobsheet 14 - Function Method                 | ✅ Selesai |
+| 12  | Jobsheet 15 - Latihan Studi kasus             | ✅ Selesai |
 
 _Daftar jobsheet akan diperbarui sesuai dengan materi dan tugas praktikum yang diberikan._
 
@@ -52,7 +55,10 @@ praktikum-daspro/
 ├── UTS/
 ├── jobsheet-09/
 ├── jobsheet-10/
-└── jobsheet-12/
+├── jobsheet-12/
+├── jobsheet-13/
+├── jobsheet-14/
+└── jobsheet-15/
 
 ```
 
